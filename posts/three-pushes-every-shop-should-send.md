@@ -89,7 +89,8 @@ These three are exactly what Harkstar is built for, from one SDK:
   when the time comes.
 - **Quiet hours** in each person's own timezone, **frequency caps** and **muted categories**, on every
   send and every plan.
-- **A holdout** in every campaign's results, with the conversions that followed.
+- **Results** for every campaign: opens, and the conversions that followed. A one-off campaign can also
+  hold back a control group, to show the lift it caused.
 
 People who haven't signed in can count too: switch a campaign to include guests, and a guest who
 abandons a cart gets the reminder, then becomes one person with their account when they sign in.
